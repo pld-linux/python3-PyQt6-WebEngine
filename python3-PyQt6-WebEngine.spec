@@ -4,25 +4,25 @@
 %define		sip_ver	6.15
 # last qt version covered by these bindings (minimal required is currently 6.0.0)
 # see sip/QtWebEngineCore/QtWebEngineCoremod.sip /%Timeline
-%define		qt_ver	%{version}
+%define		qt_ver	6.0.0
 
 Summary:	Python bindings for the Qt6WebEngine module
 Summary(pl.UTF-8):	Wiązania Pythona do modułu Qt6WebEngine
 Name:		python3-%{module}
-Version:	6.11.0
-Release:	2
+Version:	6.140.1
+Release:	1
 License:	GPL v3
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/pyqt6-webengine/
 Source0:	https://files.pythonhosted.org/packages/source/p/pyqt6-webengine/pyqt6_webengine-%{version}.tar.gz
-# Source0-md5:	5461945fc73a71f281e3233a06c1b27e
+# Source0-md5:	6987319edeaf9591a3b3aeec60367886
 URL:		https://www.riverbankcomputing.com/software/pyqtwebengine/
 BuildRequires:	Qt6WebEngine-devel >= %{qt_ver}
 BuildRequires:	pkgconfig
-BuildRequires:	python3-PyQt-builder >= 1.19
+BuildRequires:	python3-PyQt-builder >= 1.21
 BuildRequires:	python3-PyQt-builder < 2
-BuildRequires:	python3-PyQt6 >= 6.2.0
-BuildRequires:	python3-PyQt6-devel >= 6.2.0
+BuildRequires:	python3-PyQt6 >= 6.12.0
+BuildRequires:	python3-PyQt6-devel >= 6.12.0
 BuildRequires:	python3-devel >= 1:3.9
 BuildRequires:	qt6-build >= %{qt_ver}
 BuildRequires:	rpm-pythonprov
@@ -45,7 +45,7 @@ Wiązania Pythona do modułu Qt6WebEngine.
 Summary:	SIP files needed to build bindings for Qt6WebEngine
 Summary(pl.UTF-8):	Pliki SIP potrzebne do budowania wiązań do Qt6WebEngine
 Group:		Development/Languages/Python
-Requires:	python3-PyQt6-devel >= 6.2.0
+Requires:	python3-PyQt6-devel >= 6.12.0
 Requires:	sip6 >= %{sip_ver}
 Obsoletes:	sip-PyQt6-WebEngine < 6.9.0-2
 
